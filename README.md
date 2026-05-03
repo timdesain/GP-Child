@@ -1,2 +1,2 @@
 # GP-Child
-Generate Press
+Generate Press Child Theme
